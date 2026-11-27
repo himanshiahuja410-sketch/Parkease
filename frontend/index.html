@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ParkEase | Smart Parking</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand"><span class="brand-mark">P</span> Park<span>Ease</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#parking">Parking</a>
+      <a href="#how">How it works</a>
+      <a href="admin/login.html">Admin</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="user/login.html">Login</a>
+      <a class="btn btn-primary" href="user/register.html">Get Started</a>
+    </div>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>●</span> SMART PARKING, SIMPLIFIED</div>
+        <h1>Park smarter.<br><span>Live easier.</span></h1>
+        <p>Find available parking, reserve your perfect spot, and manage your parking time — all from one simple platform.</p>
+        <div class="hero-buttons">
+          <a href="user/dashboard.html" class="btn btn-primary btn-lg">Find Parking <span>→</span></a>
+          <a href="#how" class="btn btn-light btn-lg">How it works</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>250+</strong><span>Parking Spots</span></div>
+          <div><strong>98%</strong><span>Happy Users</span></div>
+          <div><strong>24/7</strong><span>Availability</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="map-card">
+          <div class="map-top">
+            <div><strong>Central Parking</strong><small>MP Nagar, Bhopal</small></div>
+            <span class="live"><i></i> Live</span>
+          </div>
+          <div class="parking-grid mini-grid">
+            <div class="slot available">A1</div>
+            <div class="slot occupied"><span>🚗</span>A2</div>
+            <div class="slot available">A3</div>
+            <div class="slot reserved"><span>🚙</span>A4</div>
+            <div class="slot available">A5</div>
+            <div class="slot occupied"><span>🚘</span>A6</div>
+            <div class="slot available">A7</div>
+            <div class="slot available">A8</div>
+            <div class="slot reserved"><span>🚗</span>B1</div>
+            <div class="slot available">B2</div>
+            <div class="slot occupied"><span>🚕</span>B3</div>
+            <div class="slot available">B4</div>
+          </div>
+          <div class="map-bottom">
+            <div><span class="dot green"></span> Available</div>
+            <div><span class="dot red"></span> Occupied</div>
+            <div><span class="dot yellow"></span> Reserved</div>
+          </div>
+        </div>
+        <div class="floating-card location-card">📍 <div><b>12</b><small>spots nearby</small></div></div>
+        <div class="floating-card secure-card">🛡️ <div><b>Verified</b><small>secure booking</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><span class="eyebrow">WHY PARKEASE</span><h2>Everything you need to park with confidence.</h2><p>Designed for drivers and parking administrators with a simple, friendly experience.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon blue">📍</div><h3>Find nearby parking</h3><p>Discover parking locations and see available spots before you arrive.</p></article>
+        <article class="feature-card"><div class="feature-icon gold">⏱️</div><h3>Flexible time slots</h3><p>Choose your duration and extend your booking when you need extra time.</p></article>
+        <article class="feature-card"><div class="feature-icon green">🔔</div><h3>Smart reminders</h3><p>Get notified before your parking session ends so you never lose track of time.</p></article>
+        <article class="feature-card"><div class="feature-icon purple">📊</div><h3>Smart analytics</h3><p>Admins can understand peak hours, demand and parking utilization.</p></article>
+      </div>
+    </section>
+
+    <section class="section parking-section" id="parking">
+      <div class="section-heading row-heading"><div><span class="eyebrow">LIVE PARKING</span><h2>See your spot before you book.</h2></div><a href="user/dashboard.html" class="text-link">View all locations →</a></div>
+      <div class="parking-showcase">
+        <div class="parking-info">
+          <span class="status-pill">● 18 spots available</span>
+          <h3>Central Parking, MP Nagar</h3>
+          <p>Near DB City Mall • Open 24 hours</p>
+          <div class="parking-price"><strong>₹20</strong><span>/ hour</span></div>
+          <a class="btn btn-primary" href="user/dashboard.html">Book a spot</a>
+        </div>
+        <div class="big-parking-grid">
+          <div class="slot available"><small>A1</small><b>Free</b></div>
+          <div class="slot reserved"><span>🚗</span><small>A2</small><b>Reserved</b></div>
+          <div class="slot available"><small>A3</small><b>Free</b></div>
+          <div class="slot occupied"><span>🚙</span><small>A4</small><b>Occupied</b></div>
+          <div class="slot available"><small>A5</small><b>Free</b></div>
+          <div class="slot available"><small>A6</small><b>Free</b></div>
+          <div class="slot reserved"><span>🚘</span><small>A7</small><b>Reserved</b></div>
+          <div class="slot available"><small>A8</small><b>Free</b></div>
+          <div class="slot occupied"><span>🚕</span><small>B1</small><b>Occupied</b></div>
+          <div class="slot available"><small>B2</small><b>Free</b></div>
+          <div class="slot available"><small>B3</small><b>Free</b></div>
+          <div class="slot reserved"><span>🚗</span><small>B4</small><b>Reserved</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="section-heading"><span class="eyebrow">HOW IT WORKS</span><h2>Parking in four simple steps.</h2></div>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Create account</h3><p>Register your details and add your vehicle.</p></div>
+        <div class="step"><span>02</span><h3>Choose a location</h3><p>Find a parking area that works for you.</p></div>
+        <div class="step"><span>03</span><h3>Select your slot</h3><p>Pick an available spot and time period.</p></div>
+        <div class="step"><span>04</span><h3>Park & relax</h3><p>Get reminders and extend your booking if needed.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div><a class="brand light" href="#">Park<span>Ease</span></a><p>Smart parking for smarter cities.</p></div><div><h4>Quick links</h4><a href="#features">Features</a><a href="user/dashboard.html">Find Parking</a><a href="admin/login.html">Admin</a></div><div><h4>Contact</h4><p>support@parkease.com</p><p>+91 90000 00000</p></div></footer>
+  <div class="copyright">© 2026 ParkEase. Minor Project Prototype.</div>
+  <script src="js/main.js"></script>
+</body>
+</html>
